@@ -1,0 +1,7 @@
+{
+    "case_summary": "Educational example case using sample input data.",
+    "ml_model_result": "1",
+    "guideline_summary": "MODERNA\nmRNA Therapeutic Products\nClinical Safety, Storage & Dosing Reference Guide\nReference Document \u2014 RAG Knowledge Base Source\n\nCompany Context\tModerna \u2014 mRNA Therapeutics\nDocument Version\t1.0\nUsed By\tmRNA-VIP Project \u2014 Week 3 (RAG) and Week 4 (LLM Report Generation)\nFormat\tPlain-text source: mrna_safety_guidelines.txt\nCase study reference referencing Moderna's public mRNA work.\n\n1.2 Refrigerated Storage\nRefrigerated storage (2C to 8C) is acceptable for short-term use immediately prior to administration. Product must never be refrozen once thawed. Vials should be kept upright and protected from light at all times, as mRNA formulations are photosensitive and repeated freeze-thaw cycles degrade the lipid nanoparticle structure.\n1.3 Transport Conditions\n\nUnopened mRNA lipid nanoparticle formulations are stored at ultra-low temperature, typically between -25C and -15C for extended shelf life, or between -80C and -60C for maximum shelf-life formulations. Product removed from ultra-low storage and placed under refrigeration (2C to 8C) is generally considered stable for up to 30 days, after which it must be discarded if unused",
+    "limitations": "The ML model and retrieved text are for educational demonstration only.",
+    "disclaimer": "This is an educational project, not clinical or medical guidance."
+}
